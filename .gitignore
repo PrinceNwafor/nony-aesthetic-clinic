@@ -1,0 +1,11 @@
+# Original source media (space/emoji filenames) — clean copies live in assets/
+/images/
+/videos/
+/logo/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.log
+/tmp/
+.vscode/
